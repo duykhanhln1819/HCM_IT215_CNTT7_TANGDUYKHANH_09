@@ -51,7 +51,7 @@ def get_customer_id(customter_id: int , db:Session = Depends(get_db)):
 def create_customer_main(input : CreateCustomerDTO,db:Session = Depends(get_db)):
     customer = customer_sevice.create_customer(db, input)
     return {
-        "statusCode" : 200,
+        "statusCode" : 201,
         "error" : None,
         "message" : "Tạo khách hàng mới thành công",
         "data" : customer
